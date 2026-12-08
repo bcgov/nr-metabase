@@ -2,6 +2,36 @@ apiVersion: v1
 entries:
   nr-metabase:
   - apiVersion: v2
+    appVersion: v0.65.8
+    created: "2026-12-08T18:48:46.922776182Z"
+    dependencies:
+    - condition: database.enabled
+      name: database
+      repository: ""
+      version: 0.1.0
+    - condition: backup.enabled
+      name: backup
+      repository: ""
+      version: 0.1.0
+    description: A Helm chart for Deploying MetaBase on Openshift with Oracle DB support.
+    digest: 3fa4c415dbb69c11f15ddf094392eaa60048e05a77b846e75b0cb114889b3654
+    keywords:
+    - nr
+    - metabase
+    - nrm
+    - nrm-metabase
+    - oracle
+    maintainers:
+    - email: omprakash.2.mishra@gov.bc.ca
+      name: Om Mishra
+    - email: derek.roberts@gov.bc.ca
+      name: Derek Roberts
+    name: nr-metabase
+    type: application
+    urls:
+    - https://github.com/bcgov/nr-metabase/releases/download/nr-metabase-0.65.8/nr-metabase-0.65.8.tgz
+    version: 0.65.8
+  - apiVersion: v2
     appVersion: v0.65.7
     created: "2026-11-24T23:59:23.556169107Z"
     dependencies:
@@ -2931,4 +2961,4 @@ entries:
     urls:
     - https://github.com/bcgov/nr-metabase/releases/download/nr-metabase-0.47.0/nr-metabase-0.47.0.tgz
     version: 0.47.0
-generated: "2026-11-24T23:59:23.55672044Z"
+generated: "2026-12-08T18:48:46.923186441Z"
