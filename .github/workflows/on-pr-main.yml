@@ -26,7 +26,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7.0.1
       - id: diff
-        uses: bcgov/actions/diff-triggers@32a9fac5afe745cca5b5ea52daf84261eaadf4b4 # v0.17.1
+        uses: bcgov/actions/diff-triggers@4e1b94f9b87caa951ea18ff325024fd144b97c12 # v1.0.0
         with:
           triggers: |
             .
@@ -63,7 +63,7 @@ jobs:
     permissions:
       packages: write
     steps:
-      - uses: bcgov/actions/builder@32a9fac5afe745cca5b5ea52daf84261eaadf4b4 # v0.17.1
+      - uses: bcgov/actions/builder@4e1b94f9b87caa951ea18ff325024fd144b97c12 # v1.0.0
         with:
           package: metabase
           tags: ${{ github.sha }}
@@ -84,7 +84,7 @@ jobs:
     timeout-minutes: 60
     steps:
       - name: Deploy to OpenShift
-        uses: bcgov/actions-openshift/oc-runner@4f90febac02688f457ab02f1b596aa069a118280 # v0.13.0
+        uses: bcgov/actions-openshift/oc-runner@3005fc32a76ba3751ea3ab29e3fb731cafbeb40e # v1.0.0
         env:
           DB_HOST_PORT: ${{ secrets.DB_HOST_PORT_ENV }}
         with:
@@ -120,6 +120,6 @@ jobs:
     runs-on: ubuntu-26.04
     timeout-minutes: 1
     steps:
-      - uses: bcgov/actions/workflow-results@32a9fac5afe745cca5b5ea52daf84261eaadf4b4 # v0.17.1
+      - uses: bcgov/actions/workflow-results@4e1b94f9b87caa951ea18ff325024fd144b97c12 # v1.0.0
         with:
           needs: ${{ toJson(needs) }}
